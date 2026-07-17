@@ -1,0 +1,1 @@
+../../../skillify/SKILL.md

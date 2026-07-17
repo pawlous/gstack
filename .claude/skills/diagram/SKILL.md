@@ -1,0 +1,1 @@
+../../../diagram/SKILL.md
